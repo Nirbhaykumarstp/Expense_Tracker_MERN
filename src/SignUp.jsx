@@ -5,7 +5,7 @@ const SignUp = () => {
     if (!opnSignIn) {
         return (
             <div className="flex justify-center gap-3 flex-col text-lg lg:text-xl">
-                <div className="text-2xl font-semibold text-center">
+                <div className="text-2xl font-semibold text-center ">
                     <h2>Create Your Account</h2>
                 </div>
                 <form className="flex  flex-col gap-3">
