@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background-color: white;
+}
+#root{
+  padding: 2rem;
+}
+
+@media (width>=32rem) {
+  #root{
+    padding: 0rem;
+  }
+}
+
+h1{
+  font-size: xx-large;
+}
+header{
+  padding: 1rem 1rem 0.5rem 1rem;
+}
+#signin{
+  padding:1.5rem ;
+}
+#signup{
+  padding:1.5rem ;
+}
+.input{
+  padding: 0 0 0 0.5rem;
+}
+@media (width>=32rem) {
+  #signin,
+  #signup {
+    padding: 2.5rem;
+  }
+}
+
+#toggle-container{
+  padding: 0.5rem;
+}
