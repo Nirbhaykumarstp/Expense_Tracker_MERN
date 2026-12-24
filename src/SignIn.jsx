@@ -15,9 +15,7 @@ const SignIn = () => {
                     <input type="password" placeholder="Enter your password" className="border rounded-lg p-1 input"/>
                 </div>
                 <div className="flex justify-center flex-row gap-4">
-                    <button onClick={(event)=>{
-                        event.preventDefault()
-                    }} className="border rounded-xl p-1 w-full">SignIn</button>
+                    <button className="border rounded-xl p-1 w-full">SignIn</button>
                 </div>
             </form>
         </div>
