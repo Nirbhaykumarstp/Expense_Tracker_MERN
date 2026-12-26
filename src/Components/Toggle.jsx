@@ -1,10 +1,8 @@
-import { useState } from "react"
-const Toggle=()=>{
-    const[isUser,SetisUser]=useState(false)
+const Toggle=(props)=>{
     return(
-        <div>
-            <button onClick={()=>SetisUser(false)} val={isUser}>New To Mykha₹cha</button>
-            <button onClick={()=>SetisUser(true)} val={isUser}>SignIn</button>
+        <div className="flex justify-center flex-row gap-5 border rounded">
+            <button onClick={()=>{props.callback(false)}} className="border rounded">New To Mykha₹cha</button>
+            <button onClick={()=>{props.callback(true)}} className="border rounded">SignIn</button>
         </div>
     )
 }
