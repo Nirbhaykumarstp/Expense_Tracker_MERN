@@ -1,10 +1,8 @@
-import Navigation from "./Navigation"
 const DashBoard=()=>{
     return(
-        <>
-            <Navigation/>
-            <h1>This is Dashboard</h1>
-        </>
+        <div>
+            <h1>DashBoard</h1>
+        </div>
     )
 }
 export default DashBoard
