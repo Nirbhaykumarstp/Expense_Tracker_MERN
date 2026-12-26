@@ -1,6 +1,6 @@
 import { useState } from 'react'
 // import './App.css'
-import SignUp from './SignUp'
+import SignUp from '../SignUp'
 import SignIn from './SignIn'
 import Toggle from './Toggle'
 const App = () => {
