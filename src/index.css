@@ -10,44 +10,57 @@ html,
 body,
 #root {
   width: 100%;
-  min-height: 100%;
+  min-height: 100%;  
 }
+
 
 body {
   background-color: white;
-}
-#root{
-  padding: 2rem;
+  line-height: 1.6;
+  min-height: 100vh;
+  
 }
 
-@media (width>=32rem) {
-  #root{
-    padding: 0rem;
+@layer base {
+  h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin-block: 0.67em;
+  }
+
+  h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-block: 0.83em;
+  }
+
+  h3 {
+    font-size: 1.17em;
+    font-weight: bold;
+    margin-block: 1em;
+  }
+}
+.page-wrapper
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100dvh;
+  align-items: center;
+  gap: 1rem;
+}
+@media (width>=48rem) and (width<=64rem) {
+  .page-wrapper{
+    flex-direction:column;
   }
 }
 
-h1{
-  font-size: xx-large;
-}
-header{
-  padding: 1rem 1rem 0.5rem 1rem;
-}
-#signin{
-  padding:1.5rem ;
-}
-#signup{
-  padding:1.5rem ;
-}
-.input{
-  padding: 0 0 0 0.5rem;
-}
-@media (width>=32rem) {
-  #signin,
-  #signup {
-    padding: 2.5rem;
+@media (width>=64rem) {
+  .page-wrapper{
+    flex-direction: row;
+    gap: 25%;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
   }
-}
-
-#toggle-container{
-  padding: 0.5rem;
 }
