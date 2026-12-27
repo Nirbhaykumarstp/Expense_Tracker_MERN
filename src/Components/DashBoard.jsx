@@ -10,7 +10,7 @@ const DashBoard = () => {
                     <button>MY Account</button>
                 </div>
             </div>
-            <h1>DashBoard</h1>
+            
         </div>
     )
 }
