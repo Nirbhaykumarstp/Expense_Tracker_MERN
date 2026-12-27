@@ -1,4 +1,6 @@
+import { useNavigate } from "react-router"
 const SignIn = () => {
+    const navigate=useNavigate()
     return (
         <>
             <form className="flex justify-center flex-col gap-2">
@@ -11,8 +13,8 @@ const SignIn = () => {
                     <input type="password" placeholder="Enter Your password" required/>
                 </div>
                 <div className="flex flex-col gap-2">
-                    <button onClick={(event) => {
-                        event.preventDefault()
+                    <button type="button" onClick={() => {
+                        navigate("/DashBoard")
                     }} className="border rounded-xl">SignIn</button>
                 </div>
             </form>
