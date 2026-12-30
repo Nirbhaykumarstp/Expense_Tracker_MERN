@@ -1,6 +1,6 @@
 const Charts = () => {
     return (
-        <div className="relative w-full h-72">
+        <div>
             <h3>This is charts visual on mobile view</h3>
         </div>
     )
