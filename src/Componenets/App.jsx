@@ -1,8 +1,8 @@
 import { useState } from 'react'
 // import './App.css'
-import SignUp from './SignUp'
-import SignIn from './SignIn'
-import Toggle from './Toggle'
+import SignUp from '../assets/SignUp'
+import SignIn from '../assets/SignIn'
+import Toggle from '../assets/Toggle'
 const App = () => {
   const [openForm, SetopenForm] = useState(true)
   const recieveInfo = (res) => {
