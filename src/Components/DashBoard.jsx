@@ -15,6 +15,7 @@ import SavingCardD from "./Desktopcomponents/SavingCardD";
 import ReportsTable from "./Desktopcomponents/ReportsTable";
 import ChartsD from "./Desktopcomponents/ChartsD";
 import TotalTransactions from "./Desktopcomponents/TotalTransactions"
+import FooterD from "./Desktopcomponents/FooterD";
 const DashBoard = () => {
     const [open, setOpen] = useState(false)
     const openMobileNav = () => {
@@ -25,7 +26,7 @@ const DashBoard = () => {
     }
     return (
         <div className="flex flex-col">
-            <header className="flex justify-between p-6 sticky top-0 z-50 bg-blue-200 md:bg-green-200 lg:bg-green-200">
+            <header className="flex justify-between pd-15 sticky top-0 z-50 bg-blue-200 md:bg-green-200 lg:bg-green-200 p-6">
                 <button className="text-xl md:hidden lg:hidden" onClick={() => { openMobileNav() }} aria-expanded={open} aria-label="Toggle navigation bar">
                     {open ? <X size={24} strokeWidth={2} /> : <Menu size={24} strokeWidth={2} />}
                 </button>
@@ -36,9 +37,9 @@ const DashBoard = () => {
                 </div>
                 <div className="flex justify-center gap-2">
                     <button className="border rounded-full md:rounded-xl lg:rounded-xl"><Sun size={24} strokeWidth={2} /></button>
-                    <label htmlFor="light/dark" className="hidden md:visible lg:visible">Light </label>
+                    <label htmlFor="light/dark" className="hidden md:block lg:block">Light </label>
                     <button className="border rounded-full md:rounded-xl lg:rounded-xl"><User size={24} strokeWidth={2} /></button>
-                    <label htmlFor="user" className="hidden md:visible lg:visible">Account</label>
+                    <label htmlFor="user" className="hidden md:block lg:block">Account</label>
                 </div>
             </header>
             {open && (<div className="bg-green-200 max-w-1/2 p-5 md:idden lg:hidden">
@@ -77,8 +78,8 @@ const DashBoard = () => {
                         <SavingCardD />
                     </div>
                 </section>
-                <section className="desktop-reports p-6 mt-10 hidden md:flex lg:flex">
-                    <div className="w-7xl flex justify-center gap-10">
+                <section className="desktop-reports p-6 mt-10 hidden justify-center md:flex lg:flex">
+                    <div className="w-7xl flex justify-between gap-10">
                         <ReportsTable />
                         <ChartsD/>
                     </div>
@@ -93,9 +94,12 @@ const DashBoard = () => {
                 <section className="hidden justify-center md:flex lg:flex">
                     <TotalTransactions/>
                 </section>
-                <section id="charts">
+                <section id="charts" className="md:hidden lg:hidden">
                     <Charts />
                 </section>  
+                <footer className="mt-10 ">
+                    <FooterD/>
+                </footer>
             </div>
         </div>
     )

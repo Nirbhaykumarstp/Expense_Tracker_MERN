@@ -1,7 +1,7 @@
 const TransactionTable=()=>{
     return(
         <div>
-            <table className="w-full text-center">
+            <table className="w-full text-center border rounded-xl">
                 <thead>
                     <th>Date</th>
                     <th>Category</th>
@@ -12,19 +12,19 @@ const TransactionTable=()=>{
                     <td>2 sep</td>
                     <td>Entertainment</td>
                     <td>200</td>
-                    <td>:</td>
+                    <td><button>:</button></td>
                 </tr>
                 <tr>
                     <td>4 sep</td>
                     <td>Food</td>
                     <td>200</td>
-                    <td>:</td>
+                    <td><button>:</button></td>
                 </tr>
                 <tr>
                     <td>2 sep</td>
                     <td>salary</td>
                     <td>600</td>
-                    <td>:</td>
+                    <td><button>:</button></td>
                 </tr>
             </table>
         </div>
