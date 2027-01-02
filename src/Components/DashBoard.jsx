@@ -1,6 +1,6 @@
 import Navigation from "./Navigation"
 import { NavLink } from "react-router";
-import { Menu, X, Funnel, Sun, User, Filter } from 'lucide-react';
+import { Menu, X, Funnel, Sun, User, Moon } from 'lucide-react';
 import { useState } from "react"
 import MonthSelector from "./Mobilecomponents/MonthSelector";
 import IncomeCard from './Mobilecomponents/IncomeCard';
@@ -16,13 +16,21 @@ import ReportsTable from "./Desktopcomponents/ReportsTable";
 import ChartsD from "./Desktopcomponents/ChartsD";
 import TotalTransactions from "./Desktopcomponents/TotalTransactions"
 import FooterD from "./Desktopcomponents/FooterD";
+import AccountDialog from "./MobileComponents/AccountDialog";
 const DashBoard = () => {
     const [open, setOpen] = useState(false)
+    const [account, setAccount] = useState(false)
     const openMobileNav = () => {
         if (open)
             setOpen(false)
         else
             setOpen(true)
+    }
+    const openAccount = () => {
+        if (account)
+            setAccount(false)
+        else
+            setAccount(true)
     }
     return (
         <div className="flex flex-col">
@@ -35,13 +43,16 @@ const DashBoard = () => {
                 <div className="hidden p-6 md:flex lg:flex">
                     <Navigation />
                 </div>
-                <div className="flex justify-center gap-2">
-                    <button className="border rounded-full md:rounded-xl lg:rounded-xl"><Sun size={24} strokeWidth={2} /></button>
-                    <label htmlFor="light/dark" className="hidden md:block lg:block">Light </label>
-                    <button className="border rounded-full md:rounded-xl lg:rounded-xl"><User size={24} strokeWidth={2} /></button>
-                    <label htmlFor="user" className="hidden md:block lg:block">Account</label>
+                <div className="flex justify-center gap-3">
+                    <button className="border rounded-full p-2 lg:p-5  "><Sun size={24} strokeWidth={2} /></button>
+                    <button className="border rounded-full p-2 lg:p-5"><Moon size={24} strokeWidth={2} /></button>
+                    <button className="border rounded-full p-2 lg:p-5" onClick={() => openAccount()}><User size={24} strokeWidth={2} /></button>
                 </div>
             </header>
+            <div className="relative">
+                {account && <AccountDialog />}
+            </div>
+
             {open && (<div className="bg-green-200 max-w-1/2 p-5 md:idden lg:hidden">
                 <nav>
                     <ul className="flex flex-col justify-center align-middle">
@@ -81,7 +92,7 @@ const DashBoard = () => {
                 <section className="desktop-reports p-6 mt-10 hidden justify-center md:flex lg:flex">
                     <div className="w-7xl flex justify-between gap-10">
                         <ReportsTable />
-                        <ChartsD/>
+                        <ChartsD />
                     </div>
                 </section>
                 <section id="cards-info" className="flex justify-center mt-10 max-w-full md:hidden lg:hidden">
@@ -92,13 +103,13 @@ const DashBoard = () => {
                     <ExpenseCard />
                 </section>
                 <section className="hidden justify-center md:flex lg:flex">
-                    <TotalTransactions/>
+                    <TotalTransactions />
                 </section>
                 <section id="charts" className="md:hidden lg:hidden">
                     <Charts />
-                </section>  
+                </section>
                 <footer className="mt-10 ">
-                    <FooterD/>
+                    <FooterD />
                 </footer>
             </div>
         </div>
